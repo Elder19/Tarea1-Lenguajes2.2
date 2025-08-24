@@ -1,0 +1,28 @@
+# Logs
+logs
+*.log
+
+# Dependencias (NO deben subirse nunca)
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Builds de React o Node
+dist/
+build/
+
+# Archivos de caché
+*.cache
+.cache/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Variables de entorno
+.env
+.env.local
